@@ -30,7 +30,6 @@ and running the command "jupyter notebook" in the terminal window that will open
 
 ## Installing Jupyter Notebook on your own computer
 
-Anaconda
-Jupyter Notebook runs on Windows, Linux, and MacOS. You might find it convenient to work on your own laptop, for example, and you are welcome to try to install [Anaconda](http://www.anaconda.com/download/) on your own. Please make sure you use the latest Python 3 version available.
+Anaconda provides an installation including Python 3 and Jupyter Notebooks (and many other things) that runs on Windows, Linux, and MacOS. If you find it convenient to work on your own laptop you are welcome to try to install [Anaconda](http://www.anaconda.com/download/) on your own. Please make sure you use the latest Python 3 version available.
 
 Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I suggest you give it a try and if it fails revert to the above options.
