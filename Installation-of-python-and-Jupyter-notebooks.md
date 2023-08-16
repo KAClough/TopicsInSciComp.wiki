@@ -5,7 +5,7 @@ The computer language chosen for this module is Python (http://www.python.org), 
 All the lab exercises are written as Jupyter (http://jupyter.org) notebooks. A Jupyter notebook contains text boxes in markdown
 (http://daringfireball.net/projects/markdown/) and programme code in Python (http://www.python.org), and the code can be run in the notebook rather than on the command line. They are especially useful for sharing code and results.
 
-# How to start Python in Jupyter Notebook
+# Getting started with Jupyter Notebooks and Python
 
 ## Running Jupyter Notebook on Campus
 
