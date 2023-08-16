@@ -32,6 +32,8 @@ Now you actually need to commit them too, adding isn't enough, and it is good to
 
     git commit -m "<Some useful commit message>"
 
+![](https://imgs.xkcd.com/comics/git_commit.png)
+
 Push to the origin so you can see it using the internet browser and it is saved forever: 
 
     git push origin <newbranchname>
