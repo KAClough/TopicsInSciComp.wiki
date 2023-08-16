@@ -7,7 +7,7 @@ All the lab exercises are written as Jupyter (http://jupyter.org) notebooks. A J
 
 # How to start Python in Jupyter Notebook
 
-##Running Jupyter Notebook on Campus
+## Running Jupyter Notebook on Campus
 
 The computer labs provide an installation of Jupyter Notebook with Python 3.8. This is ready to use, and here we will show you how to get started:
 1. Load the shortcut called Python_3.8 (this can be found by searching for "Python" in the Start menu). A terminal window will open. 
