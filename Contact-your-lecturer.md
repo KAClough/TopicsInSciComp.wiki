@@ -8,7 +8,9 @@ iii) Visit the lecturer during their office hours:
 
 Monday 4-5pm and Wednesday 10-11am
 Mathematical Sciences Building, Room: MB-225
+
 Zoom link: https://qmul-ac-uk.zoom.us/j/89223807674
+
 Meeting ID: 892 2380 7674
 
 
