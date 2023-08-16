@@ -1,0 +1,1 @@
+I apologise for not being present in person in Week 1 of the course. However, most of the things you need to do this week are just getting started with making sure you can run the python and gihub . These can be completed in your own time, or in the lab, at which the excellent PhD student Llibert will be present to help you with any issues.
