@@ -4,12 +4,6 @@
   * [[Structure of the course | Structure of the course]]
   * [[Learning outcomes of the course | Learning outcomes of the course]]
 
-* [[Background on Numerical Relativity | Background on Numerical Relativity]]
-  * [[The ADM decomposition | The ADM decomposition]]
-  * [[BSSN - from ADM to evolution | BSSN - from ADM to evolution]]
-
-* [[Technical details specific to Engrenage | Technical details specific to Engrenage]]
-
 * [[Getting started|Getting started]]
   * [[Installation of python | Installation of python]]
   * [[Installation of python modules | Installation of python modules]]
