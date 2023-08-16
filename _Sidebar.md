@@ -5,7 +5,7 @@
   * [[Learning outcomes of the course | Learning outcomes of the course]]
 
 * [[Getting started | Getting started]]
-  * [[Installation of python and Jupyter notebooks | Installation of python and Jupyter notebooks]]
+  * [[Getting started with Jupyter Notebooks and Python | Getting started with Jupyter Notebooks and Python]]
   * [[Downloading the git repository | Downloading the git repository]]
   * [[Updating the git repository | Updating the git repository]]
 
