@@ -1,6 +1,6 @@
 If you have any problems or questions, then you can (in order of preference):
 
-i) Ask the lecturer [Katy Clough](https://www.qmul.ac.uk/maths/profiles/katyclough.html), who will be present in your lectures and IT Lab sessions.
+i) Ask the lecturer [Katy Clough](https://www.qmul.ac.uk/maths/profiles/katyclough.html) during your lectures and IT Lab sessions.
 
 ii) Ask the Student Forum on the module's QM Plus page.
 
