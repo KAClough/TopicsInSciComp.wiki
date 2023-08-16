@@ -1,0 +1,1 @@
+This week you should read the introductory details in [[Introduction to the course|Introduction to the course]] follow the material in [[Getting started | Getting started]].
