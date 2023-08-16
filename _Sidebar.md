@@ -7,6 +7,7 @@
 * [[Getting started | Getting started]]
   * [[Getting started with Jupyter Notebooks and Python | Getting started with Jupyter Notebooks and Python]]
   * [[Downloading the git repository | Downloading the git repository]]
+  * [[Python environments | Python environments]]
   * [[Updating the git repository | Updating the git repository]]
 
 * [[Week by week material|Week by week material]]
