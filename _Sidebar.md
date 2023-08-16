@@ -1,7 +1,7 @@
 # Contents
 
 * [[Home: where to start|Home]]
-  * [[Structure of the course | Structure of the course]]
+  * [[Introduction to the course | Introduction to the course]]
   * [[Learning outcomes of the course | Learning outcomes of the course]]
 
 * [[Getting started | Getting started]]
