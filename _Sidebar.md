@@ -1,7 +1,6 @@
 # Contents
 
 * [[Home: where to start|Home]]
-  * [[Introduction to the course | Introduction to the course]]
 
 * [[Getting started | Getting started]]
   * [[Getting started with Jupyter Notebooks and Python | Getting started with Jupyter Notebooks and Python]]
