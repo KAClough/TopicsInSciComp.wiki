@@ -23,11 +23,11 @@ conda config --add channels conda-forge
 ```
 then
 ```
-conda config --set channel_priority strict
+conda config --set channel_priority flexible
 ```
 then
 ```
-conda create -n myenv python=3.9 scipy numpy jupyter sage git
+conda create -n myenv scipy numpy jupyter sage git
 ```
 There may be a lot of output and it may take a while to complete, and complain about conflicts that it needs to check - just leave it and be patient. If it asks if you want to continue, type `y` for yes. If you get an angry pop up window asking if you want to execute python, you can just click `no`.
 
