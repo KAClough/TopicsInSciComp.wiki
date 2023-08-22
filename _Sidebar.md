@@ -10,7 +10,7 @@
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
 
-* [[Week by week material|Week by week material]]
+* Week by week material
   * [[Week 1 | Week 1 ]]
   * [[Week 2 | Week 2 ]]
   * [[Week 3 | Week 3 ]]
