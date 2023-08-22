@@ -13,7 +13,6 @@
 * Week by week material
   * [[Week 1 | Week 1 ]]
   * [[Week 2 | Week 2 ]]
-  * [[Week 3 | Week 3 ]]
   * ...
 
 * [[Useful Resources|Useful Resources]]
