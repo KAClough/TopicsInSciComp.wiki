@@ -8,11 +8,11 @@ In this course you should only need the command line to setup environments, navi
 
 If you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", you will want to see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]] and a list of the main commands [[here|https://www.codecademy.com/article/command-line-commands]]. Basically a command line is a more basic (but also more powerful) way of [telling the computer what to do](https://www.youtube.com/watch?v=QpWhugUmV5U).
 
-**Note that for the QMUL Lab computers and AppsAnywhere interface it automatically opens a terminal when you click on the python3.8 button, but this is a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work.**
+**Note that the QMUL Lab computers and AppsAnywhere interface automatically open a terminal when you click on the python3.8 button, but this is a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work.**
 
 For example, in linux, you use `ls` to list the files in the directory, whereas in windows it is `dir`. Google is going to be your friend here - for example, try googling "how to list directories in windows terminal".
 
-I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs). The following should be enough: `mkdir` `dir` `cd` `rd`. 
+I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs). The following should be enough: `mkdir` (make a new directory) `dir` (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rd` (remove directory - be careful with this one!). 
 
 ## Set up an environment called `myenv`
 
