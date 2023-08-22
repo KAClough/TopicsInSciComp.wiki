@@ -1,1 +1,1 @@
-This week you should read the introductory details in [[Introduction to the course|Introduction to the course]] follow the material in [[Getting started | Getting started]].
+This week you should read the introductory details in the [module pages on QMPlus](https://qmplus.qmul.ac.uk/course/view.php?id=23086) and follow the material in the [[Getting started | Getting started]] section to get set up with the environment you need to complete the course.
