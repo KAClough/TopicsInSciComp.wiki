@@ -5,7 +5,7 @@
 * [[Getting started | Getting started]]
   * [[Getting started with Jupyter Notebooks and Python | Getting started with Jupyter Notebooks and Python]]
   * [[Getting files into your folder | Getting files into your folder]]
-  * [[Setting up a python environment | Setting up a python environment]]
+  * [[Setting up a virtual environment | Setting up a virtual environment]]
   * [[Creating your git repository (fork) | Creating your git repository (fork)]]
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
