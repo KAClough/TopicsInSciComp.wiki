@@ -10,15 +10,16 @@ All the lab exercises are written as Jupyter (http://jupyter.org) notebooks. A J
 ## Running Jupyter Notebook on Campus
 
 The computer labs provide an installation of Jupyter Notebook with Python 3.8. This is ready to use, and here we will show you how to get started:
+
 1. Load the shortcut called Python_3.8 (this can be found by searching for "Python" in the Start menu). A terminal window will open. 
 
-2. Create a folder named MTH5001 in the G:\ drive, e.g. by using the command “mkdir MTH5001“.
+2. Create a folder named MTH739 in the G:\ drive, e.g. by using the command “mkdir MTH739“.
 
 3. Run the command “jupyter notebook” (be careful with the spelling!).
 
-The Jupyter interface will then open in a new tab on your default web browser.
+The Jupyter interface will then open in a new tab on your default web browser, and you will be able to see the folder you just made.
 
-Each subsequent time you wish to run Jupyter Notebook, simply follow steps 1 and 3 above.
+Each subsequent time you wish to run Jupyter Notebook, you can simply follow steps 1 and 3 above.
 
 ## Running Jupyter Notebook at Home
 
