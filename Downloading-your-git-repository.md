@@ -8,7 +8,7 @@ So that git can identify you when you push and pull changes to your repository, 
 
 ## Clone repository:
 
-To clone a repository you type:
+To download a copy ("clone") a repository you type:
 
 ```
 git clone <https path copied from the git repository webpage using the green code button>
@@ -20,3 +20,5 @@ For example:
 ```
 git clone https://github.com/MissFluffyCat/TopicsInSciComp
 ```
+
+This will make a folder with all the contents of the repository in it. You can now go ahead and make some changes to the files, and open them. 
