@@ -18,6 +18,8 @@ But you are not yet *in* the new branch, so now check it out:
 
     git checkout week1_exercises
 
+## Adding changes to your branch
+
 Now go and open the week 1 jupyter notebook and change something - add another code block for example, or change some values.
 
 Having made some changes, add them all (or just specific files) so they are ready to be committed:
@@ -38,4 +40,6 @@ Push to the origin so that the changes are now saved forever:
 
 You can see the changes you made by viewing the commit in the internet browser (go to the page for your fork, and it should show a highlighted bar telling you that recent changes were made to your branch that you can click on).
 
-I usually use the web interface to do merging between branches or other more complicated things, because it shows you the changes in a nice readable interface. But you should know how to add and push commits on the command line - don't be tempted to rely too much on the GUI (graphical user interface).
+## Merging the changes back into the main branch
+
+We will discuss this further in later weeks. In summary, I usually use the web interface to do merging between branches or other more complicated things, because it shows you the changes in a nice readable interface. But you should know how to add and push commits to branches on the command line - don't be tempted to rely too much on the GUI (graphical user interface), as if you start to use remote systems you won't be able to easily get that working.
