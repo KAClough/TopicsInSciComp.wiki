@@ -1,4 +1,4 @@
-[SageMath](https://www.sagemath.org) is an open source alternative to the closed source applications Maple, Mathematica and Matlab, which allow you to do symbolic algebra (and much, much more). It is slightly more limited in its functionality, but it has the advantage of an open source community, and because its code is open source, you can really understand how and what it is doing, unlike something like Mathematica where you cannot see what it is doing "beneath the hood" because it is proprietary.
+[SageMath](https://www.sagemath.org) is an open source alternative to closed source applications like Maple, Mathematica and Matlab, which allow you to do symbolic algebra (and many other abstract and numerical mathematical operations). It is slightly more limited in its functionality, but it has the advantage of an open source community, and because its code is open source, you can really understand how and what it is doing, unlike something like Mathematica where you cannot see what it is doing "beneath the hood" because it is proprietary.
 
 ## Using SageMath if you have Windows or are using the Campus machines
 
