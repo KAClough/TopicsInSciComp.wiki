@@ -2,7 +2,7 @@
 
 The basic purpose of git is to allow you to regularly save all your changes to a code so you can go back and see where you screwed up when things don't work or revert to an earlier version that is functional and try again. In a collaboration, it allows you to see where _other people_ screwed up, and blame them (GitHub really has a `blame` button). You can also essentially use it like a fancy version of dropbox, to store all your files related to a code project, along with documentation related to it in a wiki like this one.
 
-Note that Git is the version control system that lets you manage and keep track of your source code history, whereas GitHub is a cloud-based hosting service that lets you manage Git repositories - there are other options for the latter such as BitBucket, but all use Git. (This distinction isn't really important, but software developers think it is, so I feel obliged to tell you.)
+_Note that Git is the version control system that lets you manage and keep track of your source code history, whereas GitHub is a cloud-based hosting service that lets you manage Git repositories - there are other options for the latter such as BitBucket, but all use Git. (This distinction isn't really important, but software developers think it is, so I feel obliged to tell you.)_
 
 A complete but far too comprehensive guide to git is [[here|https://www.tutorialspoint.com/git/git_quick_guide.htm]] (someone has labelled it a "git quick guide", without even a hint of irony).
 
