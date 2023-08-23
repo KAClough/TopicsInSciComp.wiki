@@ -39,5 +39,3 @@ Push to the origin so you can see it using the internet browser and it is saved 
     git push origin <newbranchname>
 
 I usually use the web interface to do merging between branches or other more complicated things, because it shows you the changes in a nice readable interface.
-
-PRO TIP: Do not wait until code is working to push it to the origin, otherwise you will probably push once a month and end up losing stuff that could have been useful. I push at the end of _every session_ in which I code and I then **go and check the comparison of the commit to the old code in the web browser** so that I see if I accidentally deleted anything (this is a real thing that happens more often than you would think). Somehow seeing it in the web browser makes mistakes more obvious. This takes about 5 minutes each time but probably saves me an hour of debugging or more at a later date. Always be kind to future you.
