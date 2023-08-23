@@ -16,7 +16,7 @@ If you don't have one already, go to git and setup a username and profile:
 https://github.com
 Given that you may want to use this profile in future professional contexts (some employers like to see your git activity, as a way of verifying your skills), I recommend that you don't call yourself something silly like `MissFluffyCat`, but use something close to your actual name as the username.
 
-Once you exist as a user in GitHub, you can navigate back to [the main page of this repository](https://github.com/KAClough/TopicsInSciComp), and you should see a bit green `code` button. If you wanted to download this repository directly, this is what you would click to get the links.
+Once you exist as a user in GitHub, you can navigate back to [the main page of this repository](https://github.com/KAClough/TopicsInSciComp), and you should see a big green `code` button. If you wanted to download this repository directly, this is what you would click to get the links (more details later).
 
 However, you don't really want _my_ repository, you would like _your own one_ so that you can make a mess of it without annoying me and everyone else on the course by accidentally deleting things or adding junk. But you want to be connected to my repository so that if I update the material you can access these updates. 
 
