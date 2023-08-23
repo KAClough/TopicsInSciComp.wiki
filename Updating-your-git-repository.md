@@ -1,30 +1,26 @@
-## Authenticating your identity via git
+When you are working on exercises, you should follow a typical software development workflow, which I detail here.
 
-If you try to do anything to your repository that needs authentication, such as pushing changes to your fork, you will need to authenticate yourself. There are various ways to doing that, detailed [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github).
+## Setup a branch
 
-My personal preferred method is to use `https` access and [create a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) because it works on most systems, even ones with firewalls.
+Your main branch should be kept _clean_, which means you should only merge code into it that works. When doing development you should work in a "branch".
 
-Once you have a personal access token, you can enter it instead of your password when performing Git operations over HTTPS.
+In the terminal, make sure you are in the base directory of your repository. You may need to `cd TopicsInSciComp' to get there.
 
-For example, to clone a repository on the command line you would enter the following git clone command. You would then be prompted to enter your username and password. When prompted for your password, enter your personal access token instead of a password.
-
-```
-G:/> git clone https://github.com/USERNAME/REPO.git
-Username: YOUR_USERNAME
-Password: YOUR_PERSONAL_ACCESS_TOKEN
-```
-
-# How to work in a git repo
-
-Make a new branch to develop a feature or fix some bug without messing up the main branch:
+Now create a new branch by doing:
 
     git branch <newbranchname>
 
+e.g. 
+
+    git branch week1_exercises
+
 But you are not yet *in* the new branch, so now check it out:
 
-    git checkout <newbranchname>
+    git checkout week1_exercises
 
-Having made changes, add them all (or just specific files) so they are ready to be committed:
+Now go and open the week 1 jupyter notebook and change something - add another code block for example, or change some values.
+
+Having made some changes, add them all (or just specific files) so they are ready to be committed:
 
     git add --all
 
@@ -36,8 +32,10 @@ Now you actually need to commit them too, adding isn't enough, and it is good to
 
 ![](https://imgs.xkcd.com/comics/git_commit.png)
 
-Push to the origin so you can see it using the internet browser and it is saved forever: 
+Push to the origin so that the changes are now saved forever: 
 
     git push origin <newbranchname>
 
-I usually use the web interface to do merging between branches or other more complicated things, because it shows you the changes in a nice readable interface.
+You can see the changes you made by viewing the commit in the internet browser (go to the page for your fork, and it should show a highlighted bar telling you that recent changes were made to your branch that you can click on).
+
+I usually use the web interface to do merging between branches or other more complicated things, because it shows you the changes in a nice readable interface. But you should know how to add and push commits on the command line - don't be tempted to rely too much on the GUI (graphical user interface).
