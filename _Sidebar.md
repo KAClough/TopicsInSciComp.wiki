@@ -9,6 +9,7 @@
   * [[Creating your git repository (fork) | Creating your git repository (fork)]]
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
+  * [[Using SageMath | Using SageMath]]
 
 * Week by week material
   * [[Week 1 | Week 1 ]]
