@@ -10,7 +10,7 @@ As a result I have written some simpler, but inevitably more inaccurate git inst
 
 ![](https://imgs.xkcd.com/comics/git.png)
 
-## Set up git:
+## Set up your username in git
 
 If you don't have one already, go to git and setup a username and profile:
 https://github.com
