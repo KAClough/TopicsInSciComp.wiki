@@ -36,7 +36,9 @@ Now you actually need to commit them too, adding isn't enough, and it is good to
 
 Push to the origin so that the changes are now saved forever: 
 
-    git push origin <newbranchname>
+    git push origin week1_exercises
+
+At this point you may be asked to authenticate yourself - see the instructions  in [Downloading your git repository](https://github.com/KAClough/TopicsInSciComp/wiki/Downloading-your-git-repository) for more details on this. Note in particular that your GitHub login password will not work for this.
 
 You can see the changes you made by viewing the commit in the internet browser (go to the page for your fork, and it should show a highlighted bar telling you that recent changes were made to your branch that you can click on).
 
