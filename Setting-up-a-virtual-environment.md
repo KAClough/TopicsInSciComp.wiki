@@ -59,9 +59,11 @@ You should now be able to use all of the packages that were installed, in partic
 
 To check this type:
 ```
-git
+git -v
 ```
-You should see something like `xxx` that indicates it now recognises the command.
+You should see something like `git version 2.42.0.windows.1` that indicates it now recognises the command.
+
+You can also try opening a Jupyter notebook as in [[Getting started with jupyter|Getting started with jupyter]].
 
 ## Remove the environment and start again
 
