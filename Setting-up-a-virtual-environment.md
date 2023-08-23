@@ -1,6 +1,6 @@
 In order to get the coding environment that we want, with packages like git, we need to use a virtual environment. This allows us to make a container for all the things we need that we can then activate, without installing them more widely in your home directory, or the network. Because this is quite a safe thing to do, even the QMUL conda environment allows it. 
 
-_Whilst here we will use `conda` because that is what is installed on the lab computers, it is more common in practise to use the python environment commands and `pip install` to install the packages as detailed [here](https://docs.python.org/3/tutorial/venv.html). The process is very similar so knowing the `conda` method will still be useful._
+_Whilst here we will use `conda` because that is what is installed on the lab computers, it is more common in practise to use the python environment commands and `pip install` to install the packages as detailed [here](https://docs.python.org/3/tutorial/venv.html). There are many, many ways to install packages, so knowing the `conda` method will be a useful start_
 
 ![](https://imgs.xkcd.com/comics/universal_install_script.png)
 
