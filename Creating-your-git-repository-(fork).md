@@ -8,6 +8,8 @@ A complete but far too comprehensive guide to git is [[here|https://www.tutorial
 
 As a result I have written some simpler, but inevitably more inaccurate git instructions to get you going. Apologies to git purists.
 
+![](https://imgs.xkcd.com/comics/git.png)
+
 ## Set up git:
 
 If you don't have one already, go to git and setup a username and profile:
