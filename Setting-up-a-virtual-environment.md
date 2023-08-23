@@ -2,7 +2,7 @@ In order to get the coding environment that we want, with packages like git, we 
 
 _Whilst here we will use `conda` because that is what is installed on the lab computers, it is more common in practise to use the python environment commands and `pip install` to install the packages as detailed [here](https://docs.python.org/3/tutorial/venv.html). The process is very similar so knowing the `conda` method will still be useful._
 
-To do this we will need to use the command line.
+To set up a virtual environment we will need to use the command line.
 
 ## Command line
 
