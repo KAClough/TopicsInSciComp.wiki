@@ -34,4 +34,4 @@ Anaconda provides an installation including Python 3 and Jupyter Notebooks (and 
 
 Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I suggest you give it a try and if it fails revert to the above options.
 
-If you have a Windows machine I strongly suggest that you [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the terminal as god intended.
+If you have a Windows machine I strongly suggest that you [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the terminal.
