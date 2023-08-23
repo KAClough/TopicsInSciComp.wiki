@@ -6,13 +6,13 @@ All the lab exercises are written as [Jupyter](http://jupyter.org) notebooks. A 
 
 ## Running Jupyter Notebook on Campus
 
-The computer labs provide an installation of Jupyter Notebook with Python 3.8. This is ready to use, and here we will show you how to get started:
+The computer labs provide an installation of Jupyter Notebook with Python 3.9. This is ready to use, and here we will show you how to get started:
 
-1. Load the shortcut called Python_3.8 (this can be found by searching for "Python" in the Start menu). A terminal window will open. 
+1. Load the shortcut called Python_3.9 (this can be found by searching for "Python" in the Start menu). A terminal window will open. 
 
-2. Create a folder named MTH739 in the G:\ drive, e.g. by using the command “mkdir MTH739“.
+2. Create a folder named MTH739 in the `G:\` drive, e.g. by typing the command `mkdir MTH739` at the terminal prompt.
 
-3. Run the command “jupyter notebook” (be careful with the spelling!).
+3. Run the command `jupyter notebook` (be careful with the spelling!).
 
 The Jupyter interface will then open in a new tab on your default web browser, and you will be able to see the folder you just made.
 
@@ -20,7 +20,7 @@ Each subsequent time you wish to run Jupyter Notebook, you can simply follow ste
 
 ## Running Jupyter Notebook at Home
 
-A Queen Mary online software server is available at [appsanywhere.qmul.ac.uk](https://appsanywhere.qmul.ac.uk). You can access it via VMware Horizon (webinterface or downloaded client). One benefit is that your files will be stored online so that you can easily access these from the Campus computer labs. Once you have started AppsAnywhere, you can access it by clicking on the Python 3.8 tile (3.9 is also fine):
+A Queen Mary online software server is available at [appsanywhere.qmul.ac.uk](https://appsanywhere.qmul.ac.uk). You can access it via VMware Horizon (webinterface or downloaded client). One benefit is that your files will be stored online so that you can easily access these from the Campus computer labs. Once you have started AppsAnywhere, you can access it by clicking on the Python 3.9 tile:
 
 <img width="140" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/df659263-0713-4341-b901-5cec24ff4907">
 
@@ -30,6 +30,6 @@ and running the command "jupyter notebook" in the terminal window that will open
 
 Anaconda provides an installation including Python 3 and Jupyter Notebooks (and many other things) that runs on Windows, Linux, and MacOS. If you find it convenient to work on your own laptop you are welcome to try to install [Anaconda](http://www.anaconda.com/download/) on your own. Please make sure you use the latest Python 3 version available.
 
-If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended.
+If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended. This will also make the installation of SageMath easier later on.
 
 Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I suggest you give it a try and if it fails revert to the above QMUL options.
