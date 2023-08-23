@@ -10,4 +10,11 @@ Jupyter notebook documentation is [[here |https://jupyter.org]].
 
 ## Git guide
 
-A complete guide to git is [[here|https://www.tutorialspoint.com/git/git_quick_guide.htm]], but see [[Downloading the git repository|Downloading the git repository]].
+A complete guide to git is [[here|https://www.tutorialspoint.com/git/git_quick_guide.htm]].
+
+## SageMath and CoCalc
+
+Details here...
+
+
+
