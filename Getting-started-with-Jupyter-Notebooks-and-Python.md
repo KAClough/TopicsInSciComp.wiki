@@ -24,7 +24,7 @@ A Queen Mary online software server is available at [appsanywhere.qmul.ac.uk](ht
 
 <img width="140" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/df659263-0713-4341-b901-5cec24ff4907">
 
-and running the command "jupyter notebook" in the terminal window that will open up.
+and you can then run the command `jupyter notebook` in the terminal window that will open up, as on Campus.
 
 ## Installing Jupyter Notebook on your own computer
 
