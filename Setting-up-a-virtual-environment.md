@@ -50,7 +50,7 @@ To activate your environment simply type:
 conda activate myenv
 ```
 
-The terminal prompt will now look like `(myenv) G:/>`. You will need to activate the environment every time to you log in and start work.
+The terminal prompt will now look like `(myenv) G:/>`. You will need to activate the environment every time you log in and start work.
 
 To deactivate just type
 ```
