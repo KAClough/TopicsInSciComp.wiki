@@ -32,6 +32,6 @@ Anaconda provides an installation including Python 3 and Jupyter Notebooks (and 
 
 If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended. This will also make the installation of SageMath easier later on.
 
-If you aren't sure how to get to a terminal on your machine, see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]].
+Once Anaconda is installed you can open a terminal and type `jupyter notebook` as above. If you aren't sure how to get to a terminal on your machine, see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]].
 
 Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I suggest you give it a try and if it fails revert to the above QMUL options.
