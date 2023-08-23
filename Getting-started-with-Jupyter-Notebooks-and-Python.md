@@ -22,7 +22,7 @@ Each subsequent time you wish to run Jupyter Notebook, you can simply follow ste
 
 ## Running Jupyter Notebook at Home
 
-A Queen Mary online software server is available at [appsanywhere.qmul.ac.uk](https://appsanywhere.qmul.ac.uk). You can access it via VMware Horizon (webinterface or downloaded client). One benefit is that your files will be stored online so that you can easily access these from the Campus computer labs. Once you have started AppsAnywhere, you can access it by clicking on the Python 3.8 tile:
+A Queen Mary online software server is available at [appsanywhere.qmul.ac.uk](https://appsanywhere.qmul.ac.uk). You can access it via VMware Horizon (webinterface or downloaded client). One benefit is that your files will be stored online so that you can easily access these from the Campus computer labs. Once you have started AppsAnywhere, you can access it by clicking on the Python 3.8 tile (3.9 is also fine):
 
 <img width="140" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/df659263-0713-4341-b901-5cec24ff4907">
 
