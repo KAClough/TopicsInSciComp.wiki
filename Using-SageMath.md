@@ -1,10 +1,12 @@
+[SageMath](https://www.sagemath.org) is an open source alternative to the closed source applications Maple, Mathematica and Matlab, which allow you to do symbolic algebra (and much, much more). It is slightly more limited in its functionality, but it has the advantage of an open source community, and because its code is open source, you can really understand how and what it is doing, unlike something like Mathematica where you cannot see what it is doing "beneath the hood" because it is proprietary.
+
 ## Using SageMath if you have Windows or are using the Campus machines
 
-We will use [CoCalc](https://cocalc.com) to run SageMath notebooks where needed. You should set up a (free) profile there so that you can save things in your profile.
+We will use [CoCalc](https://cocalc.com) to run SageMath notebooks where needed. You should set up a (free) profile there so that you can save things and come back to your projects.
 
-Set up a project (if you get stuck, ChatGPT is built in to help you!), and a SageMath notebook (similar to a Jupyter notebook, but with more functionality).
+Set up a project (maybe named MTH739), and add a SageMath notebook (similar to a Jupyter notebook, but with more functionality). If you get stuck, a ChatGPT prompt is built in to help you!
 
-In the prompt type
+In the SageMath notebook prompt type
 ```
 u = var('u')
 diff(sin(u), u)
