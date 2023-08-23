@@ -2,9 +2,11 @@ You now want to get your fork of the repository into your local computer space, 
 
 ## Set up your identity
 
-Go back to the terminal (accessed via the `python3.9` button on campus machines).
+Go back to the terminal on your local machine (accessed via the `python3.9` button on campus machines, or via AppsAnywhere).
 
 So that git can identify you when you push and pull changes to your repository, you need to [set up a user name](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git), and [the email you registered your username with](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address).
+
+You only need to do this once - it will be stored in your directory in a hidden folder so that it is accessible to git the next time it is used.
 
 ## Clone repository:
 
