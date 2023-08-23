@@ -13,7 +13,15 @@ And shift-enter to execute. This should return `cos(u)`, showing that it is work
 
 ## Using SageMath if you have installed Anaconda on your linux/Mac/WSL machine
 
-You can follow the steps [here](https://doc.sagemath.org/html/en/installation/conda.html) to install SageMath. You can either do this in your environment, or just do a general install on your machine if you think SageMath will be something you use frequently.
+You should have previously added conda-forge using:
+```
+conda config --add channels conda-forge
+```
+Now install sage by doing:
+```
+conda install sage
+```
+You can either do this in your virtual environment, or just do a general install on your machine if you think SageMath will be something you use frequently. Further details can be found [here](https://doc.sagemath.org/html/en/installation/conda.html), but you should not need them.
 
 Once installed, try to open a sagemath jupyter notebook using the terminal command
 ```
