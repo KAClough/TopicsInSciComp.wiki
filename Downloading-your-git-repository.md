@@ -23,4 +23,24 @@ For example:
 git clone https://github.com/MissFluffyCat/TopicsInSciComp
 ```
 
-This will make a folder with all the contents of the repository in it. You can now go ahead and make some changes to the files, and open them. 
+This will make a folder with all the contents of the repository in it - try accessing some of the python notebooks contained in it.
+
+## Authenticating your identity via git
+
+Cloning a public repository does not need authentication, because it is open to everyone.
+
+However, if you try to do anything to your repository that needs authentication, such as pushing changes to your fork, you will need to authenticate yourself. There are various ways to do it, detailed [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github).
+
+My personal preferred method is to use HTTPS and [create a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) because it works on most systems, even ones with firewalls.
+
+Once you have a personal access token, you can enter it instead of your password when performing Git operations over HTTPS.
+
+For example, to clone a private repository on the command line you would enter the following git clone command. If you are then prompted to enter your username and password, you enter your personal access token instead of a password.
+
+```
+G:/> git clone https://github.com/USERNAME/REPO.git
+Username: YOUR_USERNAME
+Password: YOUR_PERSONAL_ACCESS_TOKEN
+```
+
+The key thing to realise here is that *your GitHub login password will not work here*. It has to be a token.
