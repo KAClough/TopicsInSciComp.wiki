@@ -1,4 +1,21 @@
-Also try to open a sagemath jupyter notebook using the command
+## Using SageMath if you have Windows or are using the Campus machines
+
+We will use [CoCalc](https://cocalc.com) to run SageMath notebooks where needed. You should set up a (free) profile there so that you can save things in your profile.
+
+Set up a project (if you get stuck, ChatGPT is built in to help you!), and a SageMath notebook (similar to a Jupyter notebook, but with more functionality).
+
+In the prompt type
+```
+u = var('u')
+diff(sin(u), u)
+```
+And shift-enter to execute. This should return `cos(u)`, showing that it is working correctly.
+
+## Using SageMath if you have installed Anaconda on your linux/Mac/WSL machine
+
+You can follow the steps [here](https://doc.sagemath.org/html/en/installation/conda.html) to install SageMath. You can either do this in your environment, or just do a general install on your machine if you think SageMath will be something you use frequently.
+
+Once installed, try to open a sagemath jupyter notebook using the terminal command
 ```
 sage -jupyter notebook
 ```
@@ -7,4 +24,4 @@ Create a new SageMath notebook (click on `New` in the top right of the jupyter n
 u = var('u')
 diff(sin(u), u)
 ```
-And shift-enter to execute. This should return `cos(u)`.
+And shift-enter to execute. This should return `cos(u)`, showing that it is working correctly.
