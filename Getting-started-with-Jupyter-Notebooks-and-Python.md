@@ -33,3 +33,5 @@ and running the command "jupyter notebook" in the terminal window that will open
 Anaconda provides an installation including Python 3 and Jupyter Notebooks (and many other things) that runs on Windows, Linux, and MacOS. If you find it convenient to work on your own laptop you are welcome to try to install [Anaconda](http://www.anaconda.com/download/) on your own. Please make sure you use the latest Python 3 version available.
 
 Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I suggest you give it a try and if it fails revert to the above options.
+
+If you have a Windows machine I strongly suggest that you [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the terminal as god intended.
