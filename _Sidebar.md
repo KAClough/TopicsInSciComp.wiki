@@ -3,9 +3,8 @@
 * [[Home: where to start|Home]]
 
 * [[Getting started | Getting started]]
-  * [[Getting started with Jupyter Notebooks and Python | Getting started with Jupyter Notebooks and Python]]
-  * [[Getting files into your folder | Getting files into your folder]]
   * [[Setting up a virtual environment | Setting up a virtual environment]]
+  * [[Getting files into your folder (the basic way) | Getting files into your folder (the basic way)]]
   * [[Creating your git repository (fork) | Creating your git repository (fork)]]
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
