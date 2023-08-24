@@ -4,19 +4,28 @@ _Whilst here we will use `conda` because that is what is installed on the lab co
 
 ![](https://imgs.xkcd.com/comics/universal_install_script.png)
 
-To set up a virtual environment we will need to use the command line.
+To set up a virtual environment we will need to use the _command line_, which is accessed via a _terminal_.
 
 ## Command line
 
 In this course you should only need the command line to setup environments, navigate the directories and open the jupyter notebook, so you do not need to know the terminal commands in detail. 
 
-If you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", you will want to see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]] and a list of the main commands [[here|https://www.codecademy.com/article/command-line-commands]]. Basically a command line is a more basic (but also more powerful) way of [telling the computer what to do](https://www.youtube.com/watch?v=QpWhugUmV5U).
+If you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", don't worry, there are instructions below. Basically a command line is a more basic (but also more powerful) way of [telling the computer what to do](https://www.youtube.com/watch?v=QpWhugUmV5U). A list of the main commands is [[here|https://www.codecademy.com/article/command-line-commands]].
 
-**Note that the QMUL Lab computers and AppsAnywhere interface automatically open a terminal when you click on the python3.8 button, but this is a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work.**
+**Note that the QMUL Lab computers and AppsAnywhere interface automatically open a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work.
+For example, in linux, you use `ls` to list the files in the directory, whereas in windows it is `dir`. Google is going to be your friend here - for example, try googling "how to list directories in windows terminal". I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs). The following should be enough: `mkdir` (make a new directory) `dir` (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rd` (remove directory - be careful with this one!), `mv`, hold Control and press c to kill the process running in a terminal.**
 
-For example, in linux, you use `ls` to list the files in the directory, whereas in windows it is `dir`. Google is going to be your friend here - for example, try googling "how to list directories in windows terminal".
+### Opening a terminal on Campus computers
 
-I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs). The following should be enough: `mkdir` (make a new directory) `dir` (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rd` (remove directory - be careful with this one!), `mv`, hold Control and press c to kill the process running in a terminal. 
+
+
+### Opening a terminal off campus via AppsAnywhere
+
+
+
+### Opening a terminal on your own computer
+
+Because I don't know what operating system you are using, you need to look at the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]]. Usually you can just search for "terminal" in the applications menu and click on it.
 
 ## Set up an environment called `myenv`
 
