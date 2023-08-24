@@ -2,9 +2,9 @@ The main thing that you need to do this week is to make sure that you can run th
 
 You should work through the following sections in order:
 
-  * [[Getting started with Jupyter Notebooks and Python | Getting started with Jupyter Notebooks and Python]]
-  * [[Getting files into your folder | Getting files into your folder]]
-  * [[Setting up a python environment | Setting up a python environment]]
+  * [[Setting up a virtual environment | Setting up a virtual environment]]
+  * [[Getting files into your folder (the basic way) | Getting files into your folder (the basic way)]]
   * [[Creating your git repository (fork) | Creating your git repository (fork)]]
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
+  * [[Using SageMath | Using SageMath]]
