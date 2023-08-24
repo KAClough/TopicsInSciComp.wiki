@@ -6,7 +6,7 @@ _Whilst here we will use `conda` because that is what is installed on the lab co
 
 To set up a virtual environment we will need to use the _command line_, which is accessed via a _terminal_.
 
-## Command line
+## Accessing the command line via the terminal
 
 In this course you should only need the command line to setup environments, navigate the directories and open the jupyter notebook, so you do not need to know the terminal commands in detail. 
 
@@ -27,7 +27,9 @@ For example, in linux, you use `ls` to list the files in the directory, whereas 
 
 Because I don't know what operating system you are using, you need to look at the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]]. Usually you can just search for "terminal" in the applications menu and click on it.
 
-## Set up an environment called `myenv`
+## Setting p the virtual environment
+
+### Create an environment called `myenv`
 
 In the terminal, type the following to set up the environment with all the dependencies we need:
 
@@ -50,7 +52,7 @@ conda info --envs
 ```
 and seeing that `myenv` is now listed.
 
-## Activate your environment
+### Activate your environment
 
 Activating environments is essential to making the software in the environments work. Activation entails two primary functions: adding entries to your `PATH` (where the computer looks for libraries and code) for the environment and running any activation scripts that the environment may contain. 
 
@@ -66,7 +68,7 @@ To deactivate just type
 conda deactivate
 ```
 
-## Check it has worked
+### Check it has worked
 
 You should now be able to use all of the packages that were installed, in particular git, which was not in the standard anaconda installation. 
 
@@ -78,7 +80,7 @@ You should see something like `git version 2.42.0.windows.1` that indicates it n
 
 You can also try opening a Jupyter notebook as in [[Getting started with Jupyter Notebooks and Python|Getting started with Jupyter Notebooks and Python]].
 
-## Remove the environment and start again
+### Remove the environment and start again
 
 If all goes horribly wrong and you want to start again, or when this course ends and you want to tidy up the workspace, you can simply remove the environment completely by typing:
 ```
