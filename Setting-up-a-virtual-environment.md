@@ -17,7 +17,35 @@ For example, in linux, you use `ls` to list the files in the directory, whereas 
 
 ### Opening a terminal on Campus computers
 
+The computer labs provide an installation of Jupyter Notebook with Python 3.9. This is ready to use, and here we will show you how to get started:
 
+1. Load the shortcut called Python_3.9 (this can be found by searching for "Python" in the Start menu). A terminal window will open. 
+
+2. Create a folder named MTH739 in the `G:\` drive, e.g. by typing the command `mkdir MTH739` at the terminal prompt.
+
+3. Run the command `jupyter notebook` (be careful with the spelling!).
+
+The Jupyter interface will then open in a new tab on your default web browser, and you will be able to see the folder you just made.
+
+Each subsequent time you wish to run Jupyter Notebook, you can simply follow steps 1 and 3 above.
+
+## Running Jupyter Notebook at Home
+
+A Queen Mary online software server is available at [appsanywhere.qmul.ac.uk](https://appsanywhere.qmul.ac.uk). You can access it via VMware Horizon (webinterface or downloaded client). One benefit is that your files will be stored online so that you can easily access these from the Campus computer labs. Once you have started AppsAnywhere, you can access it by clicking on the Python 3.9 tile:
+
+<img width="140" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/df659263-0713-4341-b901-5cec24ff4907">
+
+and you can then run the command `jupyter notebook` in the terminal window that will open up, as on Campus.
+
+## Installing Jupyter Notebook on your own computer
+
+Anaconda provides an installation including Python 3 and Jupyter Notebooks (and many other things) that runs on Windows, Linux, and MacOS. If you find it convenient to work on your own laptop you are welcome to try to install [Anaconda](http://www.anaconda.com/download/) on your own. Please make sure you use the latest Python 3 version available.
+
+If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended. This will also make the installation of SageMath easier later on.
+
+Once Anaconda is installed you can open a terminal and type `jupyter notebook` as above. If you aren't sure how to get to a terminal on your machine, see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]].
+
+Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I suggest you give it a try and if it fails revert to the above QMUL options.
 
 ### Opening a terminal off campus via AppsAnywhere
 
