@@ -9,6 +9,8 @@ You should work through the following sections in order:
   * [[Updating your git repository | Updating your git repository]]
   * [[Using SageMath | Using SageMath]]
 
+The key packages used:
+
 ### Python
 
 _The computer language chosen for this module is Python (http://www.python.org), more specifically Python 3. You should aim to work with Python version 3.8 or higher (and definitely not Python 2). The book A Beginner's Guide to Python 3 Programming by John Hunt is available for free at the library as an [ebook](https://search.library.qmul.ac.uk/iii/encore/record/C__Rb1674165__SA%20Beginner%27s%20Guide%20to%20Python%203%20Programming__Orightresult__U__X7?lang=eng&suite=def)._
@@ -16,3 +18,11 @@ _The computer language chosen for this module is Python (http://www.python.org),
 ### Jupyter Notebook
 
 _All the lab exercises are written as [Jupyter](http://jupyter.org) notebooks. A Jupyter notebook contains text boxes in [markdown](http://daringfireball.net/projects/markdown/) (the same format used for this wiki) and programme code in [Python](http://www.python.org), and the code can be run in the notebook rather than on the command line. They are especially useful for sharing code and results._
+
+### SageMath
+
+
+
+### git
+
+
