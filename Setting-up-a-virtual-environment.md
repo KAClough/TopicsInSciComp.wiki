@@ -23,7 +23,7 @@ The computer labs provide an installation of Anaconda which is a package manager
 
 <img width="955" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/d7ed6ae9-fd07-4881-b55b-8c6e3cb57c53">
 
-2. Type 'dir' to see the directory structure, and then `mkdir MTH739` to create a folder named MTH739. Type `dir` again to see that is has appeared and `cd MTH739` to move into that directory.
+2. Type 'dir' to see the directory structure, and then `mkdir MTH739` to create a folder named MTH739. Type `dir` again to see that it has appeared and `cd MTH739` to move into that directory.
 
 ### Opening a terminal off campus via AppsAnywhere
 
