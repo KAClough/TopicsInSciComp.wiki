@@ -1,6 +1,6 @@
 In order to get the coding environment that we want, with packages like git, numpy and scipy, we need to use a virtual environment. This allows us to make a container for all the things we need that we can then activate, without installing them more widely in your home directory, or the network. Because this is quite a safe thing to do, even the QMUL conda environment allows it. 
 
-_Here we will use `conda` because that is what is installed on the lab computers, but it is more common in practise to use the python environment commands and `pip install` to install the packages as detailed [here](https://docs.python.org/3/tutorial/venv.html). There are many, many ways to install packages (see below), so knowing the `conda` method will be a useful introduction but just be aware that it is not a universal standard._
+_Here we will use Anaconda to `conda install` packages because that is what is installed on the lab computers, but it is more common in practise to use the python environment commands and `pip install` to install the packages as detailed [here](https://docs.python.org/3/tutorial/venv.html). There are many, many ways to install packages (see below), so knowing the `conda` method will be a useful introduction but just be aware that it is not a universal standard._
 
 ![](https://imgs.xkcd.com/comics/universal_install_script.png)
 
@@ -19,45 +19,31 @@ For example, in linux, you use `ls` to list the files in the directory, whereas 
 
 The computer labs provide an installation of Anaconda which is a package manager for python, and it can be used to open a terminal:
 
-1. Load the shortcut called Python_3.9, or use the 'anaconda prompt' (these can be found by searching for them in the Start menu). A terminal window will open. 
+1. Load the shortcut called Python_3.9, or use the 'anaconda prompt' (these can be found by searching for them in the Start menu). A terminal window will open, looking something like the one below. 
 
+<img width="955" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/d7ed6ae9-fd07-4881-b55b-8c6e3cb57c53">
 
+2. Type 'dir' to see the directory structure, and then `mkdir MTH739` to create a folder named MTH739. Type `dir` again to see that is has appeared and `cd MTH739` to move into that directory.
 
-2. Create a folder named MTH739 in the `G:\` drive, by typing the command `mkdir MTH739` at the terminal prompt.
-
-3. Run the command `jupyter notebook` (be careful with the spelling!).
-
-The Jupyter interface will then open in a new tab on your default web browser, and you will be able to see the folder you just made.
-
-Each subsequent time you wish to run Jupyter Notebook, you can simply follow steps 1 and 3 above.
-
-## Running Jupyter Notebook at Home
+### Opening a terminal off campus via AppsAnywhere
 
 A Queen Mary online software server is available at [appsanywhere.qmul.ac.uk](https://appsanywhere.qmul.ac.uk). You can access it via VMware Horizon (webinterface or downloaded client). One benefit is that your files will be stored online so that you can easily access these from the Campus computer labs. Once you have started AppsAnywhere, you can access it by clicking on the Python 3.9 tile:
 
 <img width="140" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/df659263-0713-4341-b901-5cec24ff4907">
 
-and you can then run the command `jupyter notebook` in the terminal window that will open up, as on Campus.
+and you can then run the commands above to move around the directories, as on Campus.
 
-## Installing Jupyter Notebook on your own computer
-
-Anaconda provides an installation including Python 3 and Jupyter Notebooks (and many other things) that runs on Windows, Linux, and MacOS. If you find it convenient to work on your own laptop you are welcome to try to install [Anaconda](http://www.anaconda.com/download/) on your own. Please make sure you use the latest Python 3 version available.
-
-If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended. This will also make the installation of SageMath easier later on.
-
-Once Anaconda is installed you can open a terminal and type `jupyter notebook` as above. If you aren't sure how to get to a terminal on your machine, see the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]].
-
-Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I suggest you give it a try and if it fails revert to the above QMUL options.
-
-### Opening a terminal off campus via AppsAnywhere
-
-
-
-### Opening a terminal on your own computer
+### Opening a terminal on your own computer and installing Anaconda
 
 Because I don't know what operating system you are using, you need to look at the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]]. Usually you can just search for "terminal" in the applications menu and click on it.
 
-## Setting p the virtual environment
+Anaconda provides an installation including Python 3 and Jupyter Notebooks (and many other things) that runs on Windows, Linux, and MacOS. If you find it convenient to work on your own laptop you are welcome to try to install [Anaconda](http://www.anaconda.com/download/) on it. Please make sure you use the latest Python 3 version available.
+
+If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended. This will also make the installation of SageMath easier later on.
+
+Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I do suggest you give it a try and if it fails revert to the above QMUL options.
+
+## Setting up the virtual environment
 
 ### Create an environment called `myenv`
 
