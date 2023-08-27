@@ -28,4 +28,6 @@ The git instructions for making a fork are [[here | https://docs.github.com/en/g
 
 The main step is to go to the button `Fork` at the top right of the repo, and click on it. You will then create a new repository called `https://github.com/DrFluffyCat/TopicsInSciComp` _(assuming you ignored my recommendation above and set your username to `DrFluffyCat`)_ that has `https://github.com/KAClough/TopicsInSciComp` as its _parent_. 
 
-You can now work on this fork freely and without fear - the beauty of git is that it saves everything, so even if you accidentally delete files they can be recovered. And since these repositories are public, anyone can see them, including me, your lecturer. You can use them to share code with me or your fellow students, and I will be asking you to upload your solutions to the activities each week to your fork, so that I can use them to track your progress and ensure you are engaged in the course.
+You can now work on this fork freely and without fear - the beauty of git is that it saves everything, so even if you accidentally delete files they can be recovered. 
+
+Since these repositories are public, anyone can see them, including me, your lecturer. You can use them to share code with me or your fellow students, and I will be asking you to upload your solutions to the activities each week to your fork, so that I can use them to track your progress and ensure you are engaged in the course. I won't judge you for being messy in this space, but be aware that it is public, especially when composing commit messages.
