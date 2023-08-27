@@ -94,7 +94,7 @@ git -v
 ```
 You should see something like `git version 2.42.0.windows.1` that indicates it now recognises the command.
 
-You can also try opening a Jupyter notebook as in [[Getting started with Jupyter Notebooks and Python|Getting started with Jupyter Notebooks and Python]].
+You can also try opening the Jupyter notebook interface by typing `jupyter notebook`.
 
 ### Remove the environment and start again
 
