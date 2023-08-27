@@ -37,7 +37,7 @@ Here I will tell you two ways - the first - [ssh keys](https://docs.github.com/e
 
 You will need to generate an SSH public/private keypair on your local machine (the one you want to get the files onto) and add the public key to your account on GitHub.com. 
 
-For more information, see [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
+Very clear instructions are given [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
 
 Every time you use Git to authenticate with GitHub, you'll be prompted to enter your SSH key passphrase, unless you've [stored the key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent).
 
