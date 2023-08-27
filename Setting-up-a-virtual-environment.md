@@ -12,8 +12,10 @@ In this course you should only need the command line to setup environments, navi
 
 If you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", don't worry, there are instructions below. Basically a command line is a more basic (but also more powerful) way of [telling the computer what to do](https://www.youtube.com/watch?v=QpWhugUmV5U). A list of the main commands is [[here|https://www.codecademy.com/article/command-line-commands]].
 
-_Note that the QMUL Lab computers and AppsAnywhere interface automatically open a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work.
-For example, in linux, you use `ls` to list the files in the directory, whereas in windows it is `dir`. Google is going to be your friend here - for example, try googling "how to list directories in windows terminal". I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs). The following should be enough: `mkdir` (make a new directory) `dir` (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rd` (remove directory - be careful with this one!), `mv` (to move a file). If all else fails the nuclear option is to hold Control and press c to kill the process running in a terminal._
+_Note that the QMUL Lab computers and AppsAnywhere interface automatically open a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work - until you enter the virtual environment at which point Linux commands will be recognised.
+For example, in linux, you use `ls` to list the files in the directory, whereas in windows it is `dir`. Google is going to be your friend here - for example, try googling "how to list directories in windows terminal". I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs)._ 
+
+The following are the key commands: `mkdir` (make a new directory) `ls` (or `dir`) (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rm` (or `rd`) (remove file - be careful with this one! Add `-r` to remove a folder and all its contents), `mv` (to move a file). If all else fails the nuclear option is to hold Control and press c to kill the process running in a terminal.
 
 ### Opening a terminal on Campus computers
 
@@ -58,7 +60,7 @@ conda config --set channel_priority flexible
 ```
 then
 ```
-conda create -n myenv scipy numpy jupyter git
+conda create -n myenv scipy numpy jupyter git vim
 ```
 There may be a lot of output and it may take a while to complete, and complain about conflicts that it needs to check - just leave it and be patient. If it asks if you want to install some packages, type `y` for yes. If you get an angry pop up window asking if you want to execute python, you can just click `no`.
 
