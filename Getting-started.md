@@ -27,4 +27,5 @@ _[SageMath](https://www.sagemath.org/) is an open source, python based software 
 
 ### git
 
+_The basic purpose of git is to allow you to regularly save all your changes to a code so you can go back and see where you screwed up when things don't work or revert to an earlier version that is functional and try again. In a collaboration, it allows you to see where other people screwed up, and blame them (GitHub really has a blame button). You can also essentially use it like a fancy version of dropbox, to store all your files related to a code project, along with documentation related to it in a wiki like this one._
 
