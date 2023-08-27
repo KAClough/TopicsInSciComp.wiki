@@ -23,7 +23,7 @@ _All the lab exercises are written as [Jupyter](http://jupyter.org) notebooks. A
 
 ### SageMath
 
-SageMath is an open source, python based software for doing algebra, analysis and other mathematical operations. If you have heard of Mathematica, it possesses the same kind of functionality as Mathematica.
+_[SageMath](https://www.sagemath.org/) is an open source, python based software for doing symbolic algebra, analysis and many other abstract and numerical mathematical operations, as an alternative to closed source applications like Maple, Mathematica and Matlab. It is slightly more limited in its functionality, but it has the advantage of an open source community, and because its code is open source, you can really understand how and what it is doing, unlike something like Mathematica where you cannot see what it is doing "beneath the hood" because it is proprietary._
 
 ### git
 
