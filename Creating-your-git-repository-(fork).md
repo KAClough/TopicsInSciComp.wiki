@@ -4,9 +4,9 @@ The basic purpose of git is to allow you to regularly save all your changes to a
 
 _Note that Git is the version control system that lets you manage and keep track of your source code history, whereas GitHub is a cloud-based hosting service that lets you manage Git repositories - there are other options for the latter such as BitBucket, but all use Git. (This distinction isn't really important, but software developers think it is, so I feel obliged to tell you.)_
 
-A complete but far too comprehensive guide to git is [[here|https://www.tutorialspoint.com/git/git_quick_guide.htm]] (someone has labelled it a "git quick guide", without even a hint of irony).
+A complete but far too comprehensive guide to git is [[here|https://www.tutorialspoint.com/git/git_quick_guide.htm]] (someone has labelled it a "git quick guide", without even a hint of irony). The GitHub [starters guide](https://docs.github.com/en/get-started/getting-started-with-git) is more useful.
 
-As a result I have written some simpler, but inevitably more inaccurate git instructions to get you going. Apologies to git purists.
+In this wiki I have written some simpler, but inevitably more inaccurate git instructions to get you going. Apologies to git purists.
 
 ![](https://imgs.xkcd.com/comics/git.png)
 
