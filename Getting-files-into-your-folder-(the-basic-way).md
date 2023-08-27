@@ -6,4 +6,4 @@ _Simply clicking on the link will usually open the notebook in a separate tab, b
 
 You may want to make a folder to keep the lab notes in using the `mkdir` command. You can also `mv filename.ipynb mydir/` to move a notebook into a folder called `mydir`.
 
-We are going to learn a more fancy way to get files using `git` in the next sections, but this is your backup method in case for some reason git doesn't work - all files will be available both in the git repo and on the QMUL Plus page. 
+We are going to learn a more fancy way to get files using `git` in the next sections, but this is your backup method in case for some reason git doesn't work - at least for the first few weeks, all files will be available both in the git repo and on the QMUL Plus page. 
