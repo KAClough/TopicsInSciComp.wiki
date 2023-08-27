@@ -8,7 +8,7 @@ To set up a virtual environment we will need to use the _command line_, which is
 
 ## Accessing the command line via the terminal
 
-In this course you should only need the command line to setup environments, navigate the directories and open the jupyter notebook, so you do not need to know the terminal commands in detail. 
+In this course you should only need the command line to setup environments, navigate the directories and open the Jupyter notebook, so you do not need to know the terminal commands in detail. 
 
 If you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", don't worry, there are instructions below. Basically a command line is a more basic (but also more powerful) way of [telling the computer what to do](https://www.youtube.com/watch?v=QpWhugUmV5U). A list of the main commands is [[here|https://www.codecademy.com/article/command-line-commands]].
 
