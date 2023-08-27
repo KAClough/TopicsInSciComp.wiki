@@ -2,9 +2,9 @@ When you are working on exercises, you should follow a typical software developm
 
 ## Setup a branch
 
-Your main branch should be kept _clean_, which means you should only merge code into it that works. When doing development you should work in a "branch".
+Your `main` branch should be kept _clean_, which means you should only merge code into it that works. When doing development you should work in a new branch.
 
-In the terminal, make sure you are in the base directory of your repository. You may need to `cd TopicsInSciComp' to get there.
+In the terminal, make sure you have the virtual environment activated and are in the base directory of your repository. You may need to `cd TopicsInSciComp' to get there.
 
 Now create a new branch by doing:
 
@@ -40,8 +40,11 @@ Push to the origin so that the changes are now saved forever:
 
 At this point you may be asked to authenticate yourself - see the instructions  in [Downloading your git repository](https://github.com/KAClough/TopicsInSciComp/wiki/Downloading-your-git-repository) for more details on this. Note in particular that your GitHub login password will not work for this.
 
-You can see the changes you made by viewing the commit in the internet browser (go to the page for your fork, and it should show a highlighted bar telling you that recent changes were made to your branch that you can click on).
+You can see the changes you made by viewing the commit in the internet browser (go to the page for your fork, and it should show a highlighted bar telling you that recent changes were made to your branch that you can click on to view the changes in more detail).
 
-## Merging the changes back into the main branch
+## Merging the branch into main
+
+
+## Updating from the parent branch
 
 We will discuss this further in later weeks. In summary, I usually use the web interface to do merging between branches or other more complicated things, because it shows you the changes in a nice readable interface. But you should know how to add and push commits to branches on the command line - don't be tempted to rely too much on the GUI (graphical user interface), as if you start to use remote systems you won't be able to easily get that working.
