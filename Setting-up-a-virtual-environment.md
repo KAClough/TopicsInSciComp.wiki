@@ -13,15 +13,17 @@ In this course you should only need the command line to setup environments, navi
 If you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", don't worry, there are instructions below. Basically a command line is a more basic (but also more powerful) way of [telling the computer what to do](https://www.youtube.com/watch?v=QpWhugUmV5U). A list of the main commands is [[here|https://www.codecademy.com/article/command-line-commands]].
 
 _Note that the QMUL Lab computers and AppsAnywhere interface automatically open a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work.
-For example, in linux, you use `ls` to list the files in the directory, whereas in windows it is `dir`. Google is going to be your friend here - for example, try googling "how to list directories in windows terminal". I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs). The following should be enough: `mkdir` (make a new directory) `dir` (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rd` (remove directory - be careful with this one!), `mv`, hold Control and press c to kill the process running in a terminal._
+For example, in linux, you use `ls` to list the files in the directory, whereas in windows it is `dir`. Google is going to be your friend here - for example, try googling "how to list directories in windows terminal". I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs). The following should be enough: `mkdir` (make a new directory) `dir` (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rd` (remove directory - be careful with this one!), `mv` (to move a file). If all else fails the nuclear option is to hold Control and press c to kill the process running in a terminal._
 
 ### Opening a terminal on Campus computers
 
-The computer labs provide an installation of Jupyter Notebook with Python 3.9. This is ready to use, and here we will show you how to get started:
+The computer labs provide an installation of Anaconda which is a package manager for python, and it can be used to open a terminal:
 
-1. Load the shortcut called Python_3.9 (this can be found by searching for "Python" in the Start menu). A terminal window will open. 
+1. Load the shortcut called Python_3.9, or use the 'anaconda prompt' (these can be found by searching for them in the Start menu). A terminal window will open. 
 
-2. Create a folder named MTH739 in the `G:\` drive, e.g. by typing the command `mkdir MTH739` at the terminal prompt.
+
+
+2. Create a folder named MTH739 in the `G:\` drive, by typing the command `mkdir MTH739` at the terminal prompt.
 
 3. Run the command `jupyter notebook` (be careful with the spelling!).
 
