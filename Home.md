@@ -2,7 +2,7 @@ Welcome to the TopicsInSciComp wiki!
 
 This is the place where all of the IT lab material for the course [Topics in Scientific Computing](https://qmplus.qmul.ac.uk/course/view.php?id=23086) will be stored and updated. Note that quizzes and coursework will be provided directly on the module page.
 
-The goal of keeping the material here is simply to familiarise you with a typical git repository, which is a very common way to store and share code in scientific collaborations (and industry). We will not use most of the features that GitHub provides, but by mastering the basics in the course you will be able to get started with it more quickly when you come across it in the future.
+_The goal of keeping the material here is simply to familiarise you with a typical git repository, which is a very common way to store and share code in scientific collaborations (and industry). We will not use most of the features that GitHub provides, but by mastering the basics in the course you will be able to get started with it more quickly when you come across it in the future._
 
 ## Description of the course: 
 
