@@ -4,7 +4,7 @@ When you are working on exercises, you should follow a typical software developm
 
 Your `main` branch should be kept _clean_, which means you should only merge code into it that works. When doing development you should work in a new branch.
 
-In the terminal, make sure you have the virtual environment activated and are in the base directory of your repository. You may need to `cd TopicsInSciComp' to get there.
+In the terminal, make sure you have the virtual environment activated and are in the base directory of your repository. You may need to `cd TopicsInSciComp` to get into it.
 
 Now create a new branch by doing:
 
