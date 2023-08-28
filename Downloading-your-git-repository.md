@@ -33,7 +33,7 @@ cp ~/.ssh/id_ed25519.pub .
 ```
 And then opening it using a text editor. In AppsAnywhere if you do everything (including logging into GitHub in the AppsAnywhere browser) it should paste across ok.
 
-Every time you use Git to authenticate with GitHub, you'll be prompted to enter your SSH key passphrase, unless you've [stored the key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent). Do not ever create an ssh key without a passcode.
+Every time you use Git to authenticate with GitHub, you'll be prompted to enter your SSH key passphrase, unless you've [stored the key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent). *Do not ever create an ssh key without a passcode, and never share the private key with anyone (the one without a `.pub` at the end.*
 
 ### Personal token
 
