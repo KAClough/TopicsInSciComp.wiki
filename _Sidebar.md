@@ -10,11 +10,6 @@
   * [[Updating your git repository | Updating your git repository]]
   * [[Using SageMath | Using SageMath]]
 
-* Week by week material
-  * [[Week 1 | Week 1 ]]
-  * [[Week 2 | Week 2 ]]
-  * ...
-
 * [[Useful Resources|Useful Resources]]
 
 * [[Contributing to this course | Contributing to this course]]
