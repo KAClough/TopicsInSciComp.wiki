@@ -1,6 +1,6 @@
-You should follow this section in the first week of the course.
+You should follow this section in the first week of the course, and you may need to refer to it in future weeks as a reference.
 
-The main thing that you need to do is to make sure that you can run the python notebooks and get course materials from github. This can be completed in your own time, or in the lab, at which the excellent PhD student Llibert will be present to help you with any issues.
+The main thing that you need to do is to make sure that you can run the python notebooks and get course materials from github. This can be completed in your own time, or in the lab (I recommend the latter, as my colleague Llibert will be present to help you with any issues).
 
 You should work through the following sections in order:
 
