@@ -44,14 +44,20 @@ You can see the changes you made by viewing the commit in the internet browser (
 
 ## Merging the branch into main
 
+Once you have completed the week's exercises, you want to pull the finished notebooks into the main repository.
+
 My recommendation is to do this via the web interface of GitHub, by making a _pull request_ on the equivalent page to [this one](https://github.com/KAClough/TopicsInSciComp/pulls) for your own fork. Click on the big green `new pull request` button. 
 
-The base branch should be `main` (where you want the changes to go) and the compare branch should be the one you want to merge changes from, e.g. week1_exercises. Once selected, you can view all the changes to be merged and approve it. 
+The base branch should be `main` (where you want the changes to go) and the compare branch should be the one you want to merge changes from, e.g. week1_exercises. Once selected, you can view all the changes to be merged and approve it - the process is mostly self explanatory. 
 
-Back in your terminal, you can type `git pull` to update these changes in the remote version to your local copy of the repository.
+_Don't worry if you do it wrong, you can't lose code in GitHub (unless you really try hard), and this course is all about learning, which is often best done by making mistakes._
+
+Back on your local computer terminal, you can type `git pull` to update for these changes in the remote cloud version in your local copy of the repository.
 
 ## Updating from the parent branch
 
-We will discuss this further in later weeks. The method is the same as the method for merging your branch into main, but the compare branch will be that from the parent, and to access this you will need to click on the blue wording `compare across forks`. 
+When I add more course material to the repository in future weeks, you will need to pull this into your own fork - it will not happen automatically (GitHub assumes you wanted to stick with the version you originally copied, unless you tell it otherwise).
+
+The method is the same as the method for merging your branch into main, but the compare branch will be the main branch from the parent repo, and to access this you will need to click on the blue wording `compare across forks`. 
 
 _I usually use the web interface to do merging between branches or other more complicated things, because it shows you the changes in a nice readable interface. But you really need to know how to add and push commits to branches on the command line as described above - don't be tempted to rely too much on the GUI (graphical user interface), as if you start to use remote systems you won't always be able to get it working._
