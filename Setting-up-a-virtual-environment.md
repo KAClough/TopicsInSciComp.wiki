@@ -23,7 +23,7 @@ The computer labs provide an installation of Anaconda which is a package manager
 
 1. Load the shortcut called Python_3.9, or use the 'anaconda prompt' (these can be found by searching for them in the Start menu). A terminal window will open, looking something like the one below. 
 
-<img width="955" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/d7ed6ae9-fd07-4881-b55b-8c6e3cb57c53">
+<img width="957" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/224baa5b-496c-4408-9258-d4af36f3a0b6">
 
 2. Type 'dir' to see the directory structure, and then `mkdir MTH739` to create a folder named MTH739. Type `dir` again to see that it has appeared and `cd MTH739` to move into that directory.
 
