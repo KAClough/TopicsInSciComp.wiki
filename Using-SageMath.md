@@ -17,8 +17,6 @@ And shift-enter to execute. This should return `cos(u)`, showing that it is work
 
 Now upload the example SageMath notebook from the Week 1 materials to CoCalc and execute the cells, just to get an idea of how it works and what it can do. 
 
-<img width="1285" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/a9cca8a1-8aa7-41a4-bb31-c3c7a184b6ff">
-
 ## Using SageMath if you have installed Anaconda on your linux/Mac/WSL machine
 
 You should have previously added conda-forge using:
