@@ -20,7 +20,9 @@ But you are not yet *in* the new branch, so now check it out:
 
 ## Adding changes to your branch
 
-Now go and open the week 1 jupyter notebook and change something - add another code block for example, or change some values.
+Now go and open the week 1 jupyter notebook and change something - add another code block for example, or change some values. Check you changes using
+
+    git status
 
 Having made some changes, add them all (or just specific files) so they are ready to be committed:
 
