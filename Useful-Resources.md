@@ -22,11 +22,5 @@ Scipy docs are [here](https://docs.scipy.org/doc/scipy/tutorial/index.html).
 
 Matplotlib docs are [here](https://matplotlib.org/stable/tutorials/introductory/quick_start.html)
 
-## SageMath and CoCalc
-
-Documentation for SageMath is [here](https://doc.sagemath.org).
-
-Cocalc can be accessed [here](https://cocalc.com). 
-
 
 
