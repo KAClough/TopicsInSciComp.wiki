@@ -3,3 +3,27 @@ First thing, activate your virtual environment:
 ```
 conda activate myenv
 ```
+
+Now go to GitHub and pull any new updates from my repository into your fork. My recommendation is to do this via the web interface of GitHub, by making a pull request on the equivalent page to [this one](https://github.com/KAClough/TopicsInSciComp/pulls) for your own fork. Click on the big green new pull request button.
+
+The base branch should be your fork's main branch (where you want the changes to go) and the compare branch will be the main branch from the parent repo (my repo) - note that to access this you will need to click on the blue wording compare across forks. Once selected, you can view all the changes to be merged and approve it - the process is mostly self explanatory.
+
+Now you want to start working on the exercises for the week in a new branch. To do this follow the [setting up a new branch instructions](https://github.com/KAClough/TopicsInSciComp/wiki/Updating-your-git-repository#setup-a-branch).
+
+Now work on the exercises, and save any changes using the jupyter interface. At the end of the class you want to save these, so now follow the [adding changes to your branch instructions](https://github.com/KAClough/TopicsInSciComp/wiki/Updating-your-git-repository#adding-changes-to-your-branch).
+
+Now all your work is saved in the cloud!
+
+You may at this point want to switch back to the main branch:
+
+```
+git checkout main
+```
+
+So you are ready to start again next week.
+
+Last thing, deactivate your environment:
+
+```
+conda deactivate myenv
+```
