@@ -8,7 +8,6 @@
   * [[Creating your git repository (fork) | Creating your git repository (fork)]]
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
-  * [[Using SageMath | Using SageMath]]
 
 * [[Useful Resources|Useful Resources]]
 
