@@ -9,7 +9,6 @@ You should work through the following sections in order:
   * [[Creating your git repository (fork) | Creating your git repository (fork)]]
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
-  * [[Using SageMath | Using SageMath]]
 
 The key packages used in this course will be:
 
@@ -20,10 +19,6 @@ _The computer language chosen for this module is [Python](http://www.python.org)
 ### Jupyter Notebook
 
 _All the lab exercises are written as [Jupyter](http://jupyter.org) notebooks. A Jupyter notebook contains text boxes in [markdown](http://daringfireball.net/projects/markdown/) (the same format used for writing this wiki) and programme code in [Python](http://www.python.org), and the code can be run in the notebook rather than on the command line. They are especially useful for sharing code and results._
-
-### SageMath
-
-_[SageMath](https://www.sagemath.org/) is an open source, python based software for doing symbolic algebra, analysis and many other abstract and numerical mathematical operations, as an alternative to closed source applications like Maple, Mathematica and Matlab. It is slightly more limited in its functionality, but it has the advantage of an open source community, and because its code is open source, you can really understand how and what it is doing, unlike something like Mathematica where you cannot see what it is doing "beneath the hood" because it is proprietary. SageMath is run in notebooks very like Jupyter ones, but requires additional packages to be installed for them to work._
 
 ### git
 
