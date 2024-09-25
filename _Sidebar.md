@@ -9,6 +9,8 @@
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
 
+* [[Weekly process for lab | Weekly process for lab]]
+
 * [[Useful Resources|Useful Resources]]
 
 * [[Contributing to this course | Contributing to this course]]
