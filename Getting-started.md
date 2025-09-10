@@ -6,7 +6,9 @@ There are several options for running the Jupyter notebooks, and you can pick wh
 
 ### Option 1: Using Google Colab (recommended if using the lab computers, and if you are new to python)
 
-You can use this on your own laptop or the lab computers. [Google Colab](https://colab.google) is a web based installation that allows you to run the Jupyter notebooks on Google servers. It is not very fast, but nothing we do in this course will be computationally heavy.
+You can use this on your own laptop or the lab computers. [Google Colab](https://colab.google) is a web based installation that allows you to run the Jupyter notebooks on Google servers. It is not very fast, but nothing we do in this course will be computationally heavy. You will just need to follow:
+
+  * [[Getting files into your folder (the basic way) | Getting files into your folder (the basic way)]]
 
 ### Option 2: Using Python on you own laptop (recommended if you want to get more experience with the command line)
 
