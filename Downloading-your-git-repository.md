@@ -1,8 +1,8 @@
-You now want to get your fork of the repository into your local computer space, either on your own computer or on the Campus ones.
+You now want to get your fork of the repository into your local computer space, i.e. somewhere on your own computer.
 
 ## Set up your identity
 
-Go back to the terminal on your local machine (accessed via the `python3.9` button/anaconda prompt on campus machines, or via AppsAnywhere). Check that you are in your virtual environment.
+Go back to the terminal and check that you are in your virtual environment.
 
 So that git can identify you when you push and pull changes to your repository, you need to [set up a user name](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git), and [the email you registered your username with](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address).
 
