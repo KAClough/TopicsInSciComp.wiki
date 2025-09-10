@@ -1,6 +1,6 @@
 In order to get the coding environment that we want, with packages like git, numpy and scipy, we need to use a virtual environment. This allows us to make a container for all the things we need that we can then activate, without installing them more widely in your home directory, or the network. Because this is quite a safe thing to do, even the QMUL conda environment allows it. 
 
-_Here we will use Anaconda to `conda install` packages because that is what is installed on the lab computers, but it is more common in practise to use the python environment commands and `pip install` to install the packages as detailed [here](https://docs.python.org/3/tutorial/venv.html). There are many, many ways to install packages (see below), so knowing the `conda` method will be a useful introduction but just be aware that it is not a universal standard._
+_Here we will use Anaconda to `conda install` packages, but you can also use the python environment commands and `pip install` to install the packages as detailed [here](https://docs.python.org/3/tutorial/venv.html). There are many, many ways to install packages (see below), so knowing the `conda` method will be a useful introduction but just be aware that it is not a universal standard._
 
 ![](https://imgs.xkcd.com/comics/universal_install_script.png)
 
@@ -12,38 +12,20 @@ In this course you should only need the command line to setup environments, navi
 
 If you are now asking yourself "what is a command line?" or "where do I find this thing called a terminal?", don't worry, there are instructions below. Basically a command line is a more basic (but also more powerful) way of [telling the computer what to do](https://www.youtube.com/watch?v=QpWhugUmV5U). A list of the main commands is [[here|https://www.codecademy.com/article/command-line-commands]].
 
-_Note that the QMUL Lab computers and AppsAnywhere interface automatically open a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work - until you enter the virtual environment at which point Linux commands will be recognised.
+_Note that some Windows computers automatically open a windows prompt, and not a linux one. For this reason, many of the commands you find online will not work - until you enter the virtual environment at which point Linux commands will be recognised.
 For example, in linux, you use `ls` to list the files in the directory, whereas in windows it is `dir`. Google is going to be your friend here - for example, try googling "how to list directories in windows terminal". I don't recommend getting too familiar with the windows commands since in any sensible software development environment you would use a linux terminal (including on Macs)._ 
 
 The following are the key commands: `mkdir` (make a new directory) `ls` (or `dir`) (list the directories) `cd` (change directory, note `cd ..` takes you up a level) `rm` (or `rd`) (remove file - be careful with this one! Add `-r` to remove a folder and all its contents), `mv` (to move a file). If all else fails the nuclear option is to hold Control and press c to kill the process running in a terminal.
 
-### Opening a terminal on Campus computers
-
-The computer labs provide an installation of Anaconda which is a package manager for python, and it can be used to open a terminal:
-
-1. Load the shortcut called Python_3.9, or use the 'anaconda prompt' (these can be found by searching for them in the Start menu). A terminal window will open, looking something like the one below. 
-
-<img width="957" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/224baa5b-496c-4408-9258-d4af36f3a0b6">
-
-2. Type 'dir' to see the directory structure, and then `mkdir MTH739` to create a folder named MTH739. Type `dir` again to see that it has appeared and `cd MTH739` to move into that directory.
-
-### Opening a terminal off campus via AppsAnywhere
-
-A Queen Mary online software server is available at [appsanywhere.qmul.ac.uk](https://appsanywhere.qmul.ac.uk). You can access it via VMware Horizon (webinterface or downloaded client). One benefit is that your files will be stored online so that you can easily access these from the Campus computer labs. Once you have started AppsAnywhere, you can access it by clicking on the Python 3.9 tile:
-
-<img width="153" alt="image" src="https://github.com/KAClough/TopicsInSciComp/assets/22890069/b146861d-d7dc-4cf5-9313-66ce325e59e2">
-
-and you can then run the commands above to move around the directories, as on Campus.
-
-### Opening a terminal on your own computer and installing Anaconda
+### Opening a terminal and installing Anaconda
 
 Because I don't know what operating system you are using, you need to look at the instructions  [[here|https://www.ionos.co.uk/help/email/troubleshooting-mail-basicmail-business/access-the-command-prompt-or-terminal]]. Usually you can just search for "terminal" in the applications menu and click on it.
 
 Anaconda provides an installation including Python 3 and Jupyter Notebooks (and many other things) that runs on Windows, Linux, and MacOS. If you find it convenient to work on your own laptop you are welcome to try to install [Anaconda](http://www.anaconda.com/download/) on it. Please make sure you use the latest Python 3 version available.
 
-If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as nature intended. This will also make the installation of SageMath easier later on.
+If you have a Windows machine I strongly suggest that you first [install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install), so that you can use the linux terminal as Nature intended.
 
-Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I do suggest you give it a try and if it fails revert to the above QMUL options.
+Note that the School of Mathematical Sciences does not provide support for your own installation, but it is relatively straightforward (at least on Macs!), so I do suggest you give it a try and if it fails revert to the Colab option.
 
 ## Setting up the virtual environment
 
@@ -79,7 +61,7 @@ To activate your environment simply type:
 conda activate myenv
 ```
 
-The terminal prompt will now look like `(myenv) G:/>`. You will need to activate the environment every time you log in and start work.
+The terminal prompt will now look something like `(myenv) G:/>`. You will need to activate the environment every time you log in and start work.
 
 To deactivate just type
 ```
