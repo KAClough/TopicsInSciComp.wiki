@@ -10,7 +10,9 @@ First thing, activate your virtual environment:
 conda activate myenv
 ```
 
-Download the new lab file from the module page, and put it in a folder you can access from the command line. Navigate to the folder in the command line and type `jupyter notebook` to open the interface in your browser. Open the lab file and edit it.
+Download the new lab file from the module page, and put it in a folder you can access from the command line. Navigate to the folder in the command line and type `jupyter notebook` to open the interface in your browser. Open the lab file and edit it, save any changes before closing the browser. 
+
+To kill the process in the terminal after closing the browser, you may need to do `Ctrl-C` and confirm you want to kill the process. 
 
 ### For those using GitHub
 
