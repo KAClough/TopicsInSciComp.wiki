@@ -1,6 +1,6 @@
 ### For those using Google Colab
 
-Download the new lab file from the module page, and open it in Colab. 
+Download the new lab file from the module page into a folder, and then upload it from there to Colab (do `Open Colab`, then `Upload` and select it from your directory). You can now edit it and run it in the browser. 
 
 ### For those using the python installation (e.g. Anaconda) on their own machine, but not GitHub
 
