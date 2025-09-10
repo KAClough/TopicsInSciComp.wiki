@@ -4,18 +4,22 @@ The main thing that you need to do is to make sure that you can run the python n
 
 There are several options for running the Jupyter notebooks, and you can pick whichever you feel most comfortable with. You can use your own laptop or the lab computers, but if using the lab computers, my strong recommendation is *not* to use their inbuilt python installation, as it is unreliable, and instead use the Google Colab option below.
 
-### Option 1: Using Google Colab (recommended if using the lab computers)
+### Option 1: Using Google Colab (recommended if using the lab computers, and if you are new to python)
 
 You can use this on your own laptop or the lab computers. [Google Colab](https://colab.google) is a web based installation that allows you to run the Jupyter notebooks on Google servers. It is not very fast, but nothing we do in this course will be computationally heavy.
 
-### Option 2: Using Python on you own laptop
+### Option 2: Using Python on you own laptop (recommended if you want to get more experience with the command line)
 
-...
-
-You should work through the following sections in order:
+You should work through the following sections:
 
   * [[Setting up a virtual environment | Setting up a virtual environment]]
   * [[Getting files into your folder (the basic way) | Getting files into your folder (the basic way)]]
+
+### Option 3: Using Python on you own laptop, and GitHub to get and store files (recommended if you want to get more experience with GitHub, but only if you are quite confident in the command line)
+
+You should work through the following sections:
+
+  * [[Setting up a virtual environment | Setting up a virtual environment]]
   * [[Creating your git repository (fork) | Creating your git repository (fork)]]
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
