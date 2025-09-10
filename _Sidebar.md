@@ -8,8 +8,7 @@
   * [[Creating your git repository (fork) | Creating your git repository (fork)]]
   * [[Downloading your git repository | Downloading your git repository]]
   * [[Updating your git repository | Updating your git repository]]
-
-* [[Weekly process for lab | Weekly process for lab]]
+  * [[Weekly process for lab | Weekly process for lab]]
 
 * [[Useful Resources|Useful Resources]]
 
