@@ -1,3 +1,19 @@
+### For those using Google Colab
+
+Download the new lab file from the module page, and open it in Colab. 
+
+### For those using the python installation (e.g. Anaconda) on their own machine, but not GitHub
+
+First thing, activate your virtual environment:
+
+```
+conda activate myenv
+```
+
+Download the new lab file from the module page, and put it in a folder you can access from the command line. Navigate to the folder in the command line and type `jupyter notebook` to open the interface in your browser. Open the lab file and edit it.
+
+### For those using GitHub
+
 First thing, activate your virtual environment:
 
 ```
