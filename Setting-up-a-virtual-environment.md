@@ -42,7 +42,7 @@ conda config --set channel_priority flexible
 ```
 then
 ```
-conda create -n myenv scipy numpy matplotlib jupyter git vim
+conda create -n myenv scipy numpy sympy matplotlib jupyter git vim
 ```
 There may be a lot of output and it may take a while to complete, and complain about conflicts that it needs to check - just leave it and be patient. If it asks if you want to install some packages, type `y` for yes. If you get an angry pop up window asking if you want to execute python, you can just click `no`.
 
