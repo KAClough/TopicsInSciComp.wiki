@@ -1,4 +1,4 @@
-Open the [QM Plus module page](https://qmplus.qmul.ac.uk/course/view.php?id=27854) using your internet browser, and scroll down to the Week 1 tab - you should see a downloadable file under the heading Lab Notebook. 
+Open the [QM Plus module page](https://qmplus.qmul.ac.uk/course/view.php?id=33727) using your internet browser, and scroll down to the Week 1 tab - you should see a downloadable file under the heading Lab Notebook. 
 
 Find the file labelled `week1-lab.ipynb` (all Jupyter Notebook documents have the file extension ".ipynb") and *right-click* on the link. This will allow you to save the file to a chosen folder (`save link as...`). 
 
